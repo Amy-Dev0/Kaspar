@@ -189,7 +189,7 @@ header nav .form i {
   min-height: 100vh;
   /* to cover all the page */
   background-color: #1f2021;
-  background-image: url("/images/subscribe.jpg");
+  background-image: url("../images/subscribe.jpg");
   background-size: cover;
   position: relative;
 }
@@ -316,7 +316,7 @@ header nav .form i {
   padding-bottom: var(--section-padding);
   height: 600px;
   position: relative;
-  background-image: url("/images/subscribe.jpg");
+  background-image: url("../images/subscribe.jpg");
   background-size: cover;
   display: flex;
   align-items: center;
